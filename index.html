@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE STYLE EDIT | Moda y estilo</title>
+<style>
+:root{--cream:#f5f0e8;--beige:#dfd2c1;--ink:#24211f;--muted:#766e66;--white:#fffdf9;--accent:#a77d69}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{background:var(--cream);padding:18px 7%;position:sticky;top:0;z-index:10;border-bottom:1px solid #e8dfd5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:3px;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+nav a:hover{color:var(--accent)}
+.hero{min-height:510px;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:7%;color:white}
+.hero-content{max-width:560px}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.03;margin:15px 0}
+.hero p{font-size:17px;max-width:470px}
+.btn{display:inline-block;background:var(--ink);color:white;padding:13px 22px;text-decoration:none;border:0;cursor:pointer;margin-top:12px;font-size:13px;letter-spacing:1px}
+.btn.light{background:var(--cream);color:var(--ink)}
+section{padding:75px 7%}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.section-head h2{font:40px Georgia,serif;margin:5px 0 12px}
+.section-head p{color:var(--muted)}
+.kicker{color:var(--accent);letter-spacing:3px;text-transform:uppercase;font-size:11px}
+.intro-grid,.cards,.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.intro-card,.card,.tip{background:var(--cream);padding:24px}
+.intro-card img,.card img{width:100%;height:260px;object-fit:cover;display:block;margin-bottom:18px}
+h3{font:25px Georgia,serif;margin:8px 0}
+.card p,.intro-card p,.tip p{color:var(--muted);font-size:14px}
+.soft{background:var(--cream)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.two-col img{width:100%;max-height:490px;object-fit:cover}
+.text-link{color:var(--ink);font-weight:bold}
+.style-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.style-card{position:relative;min-height:330px;overflow:hidden;background:#ddd}
+.style-card img{width:100%;height:330px;object-fit:cover;display:block;transition:transform .4s}
+.style-card:hover img{transform:scale(1.04)}
+.style-card div{position:absolute;bottom:0;left:0;right:0;padding:35px 18px 18px;color:white;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.style-card h3{margin:0}
+.tips-grid{grid-template-columns:repeat(2,1fr)}
+.tip{border-left:3px solid var(--accent)}
+.tip strong{font-family:Georgia,serif;font-size:20px}
+.basics{padding-left:20px}
+.basics li{margin:8px 0}
+.carousel{max-width:900px;margin:auto;position:relative}
+.slide{display:none;text-align:center}
+.slide.active{display:block}
+.slide img{width:100%;height:470px;object-fit:cover}
+.slide p{font-family:Georgia,serif;font-size:20px}
+.carousel-controls{display:flex;justify-content:center;gap:12px;margin-top:15px}
+.carousel-controls button{background:var(--ink);color:white;border:0;padding:11px 20px;cursor:pointer}
+.faq{max-width:850px;margin:auto}
+details{padding:17px 5px;border-bottom:1px solid var(--beige)}
+summary{cursor:pointer;font-weight:bold}
+details p{color:var(--muted)}
+.links{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.links a{color:var(--ink)}
+footer{background:#292522;color:#f8f3ec;padding:45px 7%}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+footer p,footer a{color:#ded4c9;font-size:14px}
+footer iframe{width:100%;height:210px;border:0}
+.small{font-size:12px;color:#bdb2a7}
+@media(max-width:760px){header{position:static}.nav{justify-content:center}nav{justify-content:center;gap:12px}.hero{min-height:430px}.intro-grid,.cards,.style-grid,.two-col,.footer-grid{grid-template-columns:1fr}.tips-grid{grid-template-columns:1fr}.slide img{height:300px}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">THE STYLE EDIT</div>
+    <nav>
+      <a href="#inicio">Inicio</a><a href="#tendencias">Tendencias</a><a href="#estilos">Estilos</a><a href="#combinar">Cómo combinar</a><a href="#galeria">Galería</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="eyebrow">Moda · inspiración · personalidad</div>
+    <h1>Tu estilo,<br>tus reglas.</h1>
+    <p>La moda es una forma de expresarnos. Encuentra inspiración, descubre diferentes estilos y crea looks que se sientan como tú.</p>
+    <a class="btn light" href="#tendencias">EXPLORAR</a>
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <div class="kicker">Bienvenida</div><h2>Más que ropa, una forma de ser</h2>
+    <p>Vestirnos también es una manera de mostrar nuestra personalidad. No se trata de usar todo lo que está de moda, sino de elegir lo que nos gusta y nos hace sentir cómodos.</p>
+  </div>
+  <div class="intro-grid">
+    <article class="intro-card"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Amigas viendo ropa"><h3>Inspiración</h3><p>Ideas para probar nuevas combinaciones y encontrar prendas que vayan contigo.</p></article>
+    <article class="intro-card"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Prendas de ropa"><h3>Tu guardarropa</h3><p>Aprende a aprovechar lo que ya tienes y a combinarlo de diferentes maneras.</p></article>
+    <article class="intro-card"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Look de moda"><h3>Estilo propio</h3><p>Conoce estilos distintos y toma ideas para crear uno que represente quién eres.</p></article>
+  </div>
+</section>
+
+<section class="soft" id="tendencias">
+  <div class="section-head"><div class="kicker">Lo que inspira</div><h2>Tendencias y nuevas ideas</h2><p>Las tendencias cambian constantemente, pero puedes adaptarlas a tus gustos en lugar de seguirlas todas.</p></div>
+  <div class="cards">
+    <article class="card"><a href="https://www.vogue.com/fashion" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80" alt="Inspiración de pasarela"></a><h3>Tendencias</h3><p>Colores, siluetas, prendas y accesorios que aparecen en editoriales, pasarelas y redes. Úsalos como inspiración para crear tus propios looks.</p><a class="text-link" href="https://www.vogue.com/fashion" target="_blank" rel="noopener">Ver inspiración de moda</a></article>
+    <article class="card"><a href="https://www.fashionrevolution.org/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Ropa y estilo"></a><h3>Moda sostenible</h3><p>Comprar con más conciencia, cuidar las prendas, intercambiar ropa y buscar opciones de segunda mano también forman parte de la moda.</p><a class="text-link" href="https://www.fashionrevolution.org/" target="_blank" rel="noopener">Conocer más</a></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=800&q=80" alt="Redes sociales"><h3>Moda en redes</h3><p>TikTok, Instagram y Pinterest ayudan a compartir ideas, descubrir marcas y conocer distintas formas de combinar ropa.</p></article>
+  </div>
+</section>
+
+<section id="estilos">
+  <div class="section-head"><div class="kicker">Encuentra tu favorito</div><h2>Algunos estilos para inspirarte</h2><p>No tienes que elegir uno solo. Puedes mezclar elementos de varios estilos y hacerlos tuyos.</p></div>
+  <div class="style-grid">
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Estilo casual"><div><h3>Casual</h3><span>Comodidad y prendas para todos los días.</span></div></article>
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=80" alt="Estilo elegante"><div><h3>Elegante</h3><span>Looks clásicos, cuidados y sofisticados.</span></div></article>
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=800&q=80" alt="Estilo urbano"><div><h3>Streetwear</h3><span>Inspiración urbana, tenis y prendas amplias.</span></div></article>
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Estilo clásico"><div><h3>Old money</h3><span>Prendas clásicas y tonos neutros.</span></div></article>
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Estilo romántico"><div><h3>Coquette / romántico</h3><span>Moños, detalles delicados y tonos suaves.</span></div></article>
+    <article class="style-card"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Prendas básicas"><div><h3>Minimalista</h3><span>Prendas sencillas y combinaciones limpias.</span></div></article>
+  </div>
+</section>
+
+<section class="soft" id="combinar">
+  <div class="two-col">
+    <div><div class="kicker">Consejos fáciles</div><h2 style="font:40px Georgia,serif">Arma outfits a tu manera</h2><p>No necesitas tener muchísima ropa para crear combinaciones diferentes. A veces, las prendas más sencillas son las que más se aprovechan.</p>
+      <div class="tips-grid">
+        <div class="tip"><strong>Combina colores</strong><p>Empieza con tonos neutros y agrega un color que destaque.</p></div>
+        <div class="tip"><strong>Usa accesorios</strong><p>Un bolso, cinturón o unos aretes pueden cambiar un look.</p></div>
+        <div class="tip"><strong>Prueba capas</strong><p>Una chamarra o camisa abierta puede darle otro toque al outfit.</p></div>
+        <div class="tip"><strong>Siéntete cómoda</strong><p>El mejor look también es uno con el que te sientes tú misma.</p></div>
+      </div>
+    </div>
+    <div><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85" alt="Selección de prendas para combinar">
+      <h3>Prendas básicas que puedes aprovechar</h3>
+      <ul class="basics"><li>Playera blanca o negra</li><li>Jeans que te queden cómodos</li><li>Camisa sencilla</li><li>Blazer o chamarra neutra</li><li>Tenis y zapatos versátiles</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="section-head"><div class="kicker">Un poco de inspiración</div><h2>Galería de looks</h2><p>Desliza para ver ideas de prendas, combinaciones y accesorios.</p></div>
+  <div class="carousel">
+    <div class="slide active"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Outfit casual"><p>Looks casuales para todos los días</p></div>
+    <div class="slide"><img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1200&q=85" alt="Look elegante"><p>Ideas para un estilo más elegante</p></div>
+    <div class="slide"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=85" alt="Moda urbana"><p>Inspiración de moda urbana</p></div>
+    <div class="slide"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Ropa y accesorios"><p>Prendas y accesorios que hacen la diferencia</p></div>
+    <div class="carousel-controls"><button type="button" onclick="changeSlide(-1)">← Anterior</button><button type="button" onclick="changeSlide(1)">Siguiente →</button></div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="section-head"><div class="kicker">¿Sabías que...?</div><h2>Preguntas sobre moda</h2></div>
+  <div class="faq">
+    <details><summary>¿Qué es una prenda básica?</summary><p>Es una prenda sencilla y fácil de combinar, como una playera blanca, unos jeans o una camisa neutra.</p></details>
+    <details><summary>¿Cómo puedo encontrar mi estilo?</summary><p>Puedes empezar guardando looks que te gusten, probar diferentes combinaciones y fijarte en qué prendas te hacen sentir cómoda y segura.</p></details>
+    <details><summary>¿Qué significa moda sostenible?</summary><p>Es una forma de consumir moda considerando su impacto ambiental y social, por ejemplo, cuidando la ropa, reutilizando prendas y comprando de manera más consciente.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div class="kicker">Para seguir explorando</div><h2>Más sobre el mundo de la moda</h2><p>Algunas páginas donde puedes encontrar información e inspiración.</p></div>
+  <div class="links">
+    <a href="https://www.vogue.com/" target="_blank" rel="noopener">Vogue</a>
+    <a href="https://www.fashionrevolution.org/" target="_blank" rel="noopener">Fashion Revolution</a>
+    <a href="https://www.fitnyc.edu/museum/" target="_blank" rel="noopener">Museum at FIT</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div><div class="logo">THE STYLE EDIT</div><p>Proyecto escolar sobre moda, tendencias y estilo personal.</p>
+      <p><strong>Nombre:</strong> Escribe aquí tu nombre</p><p><strong>Grupo:</strong> Escribe aquí tu grupo</p><p><strong>Fecha:</strong> Escribe aquí la fecha</p>
+      <p class="small">La moda es una forma de expresión: crea tu propio estilo.</p>
+    </div>
+    <div><p><strong>Ubicación relacionada con la moda</strong></p><iframe title="Museum at FIT en Nueva York" src="https://www.google.com/maps?q=Museum%20at%20FIT%20New%20York&output=embed" loading="lazy"></iframe></div>
+  </div>
+</footer>
+
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+function showSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  currentSlide = (index + slides.length) % slides.length;
+  slides[currentSlide].classList.add('active');
+}
+function changeSlide(direction) {
+  showSlide(currentSlide + direction);
+}
+</script>
+</body>
+</html>
